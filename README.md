@@ -8,7 +8,7 @@ Refer to media coverage from 2013 and 2020.
 
 Congressional committee reports and transcripts wrt past "zombie" EAS alerts are out-of-scope for this archive, but recommended reading for full-scope background from 2010 onward. 
 
-Repository contains URLs for Shodan searches, FCC response to security researcher comment wrt security posture recommendations, URLs to prior media coverage, eBay "EAS for sale" examples to illustrate supply-chain and adversary acquisition risks, distribution by ISP and .edu and sundry screenshots, as appropriate.
+Repository contains URLs for Shodan searches, FCC EAS oversight responses to my security researcher comments wrt security posture recommendations, URLs to prior media coverage, eBay "EAS for sale" examples to illustrate supply-chain and adversary acquisition risks, distribution by ISP and .edu and sundry screenshots, as appropriate.
 
 Note no current direct exposed EAS IP addresses are disclosed, other than in sample EAS screenshots to illustrate real-world exposure and web interface characteristics.  Repository contains PDF of previous disclosure of IP addresses as archived posts to public EAS mailinglist in 2020 intended to raise awareness to the US broadcaster technical community with the goal of reducing public Internet EAS exposure.
 
