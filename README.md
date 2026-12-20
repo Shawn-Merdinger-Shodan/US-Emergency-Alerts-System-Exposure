@@ -12,6 +12,14 @@ Repository contains URLs for Shodan searches, FCC EAS oversight responses to my 
 
 Note no current direct exposed EAS IP addresses are disclosed, other than in sample EAS screenshots to illustrate real-world exposure and web interface characteristics.  Repository contains PDF of previous disclosure of IP addresses as archived posts to public EAS mailinglist in 2020 intended to raise awareness to the US broadcaster technical community with the goal of reducing public Internet EAS exposure.
 
+Note this research focus is on public Internet exposure of EAS devices from three prominent EAS manufacturers.  Specifically, there is no detailed documentation or in this repository covering software vulnerabilities "bugs" and exploitation of EAS devices is completely out-of-scope in both my research and in disclosure via this repository.
+
+To wit:  In the threat landscape today, any Internet exposed device is hackable.  
+
+"It's like breaking into a computer.  All it takes is time."  -- The Matrix (1999)
+
+https://www.youtube.com/watch?v=GPRbIlMJI4Y
+
 Additional technical barriers to potential adversary misuse of these data entail Shodan itself requiring a registered account for basic searches, and a paid-tier account for more expansive search capability, of which I recommend (note that I have zero financial ties to Shodan and do not benefit financially from this recommendation).
 
 Shawn Merdinger
