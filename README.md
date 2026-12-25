@@ -14,7 +14,9 @@ Note no current direct exposed EAS IP addresses are disclosed, other than in sam
 
 Best practices dictate and (most) vendors recommend sensitive and specialized computing devices that utilize networking be properly configured with isolated network architecture, often NAT'd with RFC 1918 address space.
 
-Note this research focus is on public Internet exposure of EAS devices from three (3) prominent EAS manufacturers.  Specifically, there is no detailed documentation in this repository covering software vulnerabilities ("bugs") and note especially that any coverage wrt exploitation of EAS devices is completely out-of-scope in both my research activities and in disclosure via this repository.  I don't hack EAS -- I look for and document EAS Internet exposure.  I don't need to waste my valuable time and go-a-hunting-to-find-exploits-in-yet-another-box simply because of this fact:  Anything built by a man can be broken by a man.  
+Note this research focus is on public Internet exposure of EAS devices from three (3) prominent EAS manufacturers.  Specifically, there is no detailed documentation in this repository covering software vulnerabilities ("bugs") and note especially that any coverage wrt exploitation of EAS devices is completely out-of-scope in both my research activities and in disclosure via this repository.
+
+I don't hack EAS -- I look for and document EAS Internet exposure.  I don't need to waste my valuable time and go-a-hunting-to-find-exploits-in-yet-another-box simply because of this fact:  Anything built by a man can be broken by a man.  Once I gained physical possession of the EAS device it was over.  So I never dedicated the extra time needed to conduct a formal security evaluation of my EAS from eBay. 
 
 To wit:  In the threat landscape today, any Internet exposed device is vulnerable, hackable, pwnable and cooked with enough effort...and a machine will "help" you!
 
