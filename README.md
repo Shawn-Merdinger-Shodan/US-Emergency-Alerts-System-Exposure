@@ -14,7 +14,7 @@ Note no current direct exposed EAS IP addresses are disclosed, other than in sam
 
 Best practices dictate and (most) vendors recommend sensitive and specialized computing devices that utilize networking be properly configured with isolated network architecture, often NAT'd with RFC 1918 address space.
 
-Note this research focus is on public Internet exposure of EAS devices from three (3) prominent EAS manufacturers.  Specifically, there is no detailed documentation in this repository covering software vulnerabilities "bugs" and exploitation of EAS devices is completely out-of-scope in both my research and in disclosure via this repository.
+Note this research focus is on public Internet exposure of EAS devices from three (3) prominent EAS manufacturers.  Specifically, there is no detailed documentation in this repository covering software vulnerabilities ("bugs") and note especially that any coverage wrt exploitation of EAS devices is completely out-of-scope in both my research activities and in disclosure via this repository.
 
 To wit:  In the threat landscape today, any Internet exposed device is hackable.  
 
