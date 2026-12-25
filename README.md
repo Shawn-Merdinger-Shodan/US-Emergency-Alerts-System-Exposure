@@ -22,6 +22,6 @@ To wit:  In the threat landscape today, any Internet exposed device is hackable.
 
 https://www.youtube.com/watch?v=GPRbIlMJI4Y
 
-Additional technical barriers to potential adversary misuse of these data entail Shodan itself requiring a registered account for basic searches, and a paid-tier account for more expansive search capability, of which I recommend (note that I have zero business of other financial ties to Shodan and do not benefit financially from this recommendation).
+Additional technical barriers to potential adversary misuse of these data entail Shodan itself requiring a registered account for basic searches, and a paid-tier account for more expansive search capability, of which I recommend (note that I have zero business or other financial ties to Shodan and do not benefit financially from this recommendation).
 
 Shawn Merdinger
